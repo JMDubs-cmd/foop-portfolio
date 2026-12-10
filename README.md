@@ -56,7 +56,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned a lot in Java, from basic things such as printing, to the more advanced stuff such as using printf, arithmetic operations, and even setting a boolean variable to a condition.
 - **What was hard, and what helped:** The "Samal Day Trip Budget (Hard)" was hard, and the "Org Shirt Order (Med)" helped.
-- **My best program here:** [Org Shirt Order (Med)](01-Java-Basics) 
+- **My best program here:** [Org Shirt Order (Med)](01-Java-Basics.zip) 
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned even more in Java, such as using loops, nested loops, conditionals, switch, and break and continue.
