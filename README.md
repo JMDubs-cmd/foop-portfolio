@@ -56,27 +56,27 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 1: Java Basics
 - **What I learned:** I learned a lot in Java, from basic things such as printing, to the more advanced stuff such as using printf, arithmetic operations, and even setting a boolean variable to a condition.
 - **What was hard, and what helped:** The "Samal Day Trip Budget (Hard)" was hard, and the "Org Shirt Order (Med)" helped.
-- **My best program here:** [Org Shirt Order (Med)](<01-Java-Basics/Org Shirt Order (Med)>) 
+- **My best program here:** [Org Shirt Order (Med)](<01-Java-Basics/Org Shirt Order>) 
 
 ### Topic 2: Control Structures
 - **What I learned:** I learned even more in Java, such as using loops, nested loops, conditionals, switch, and break and continue.
 - **What was hard, and what helped:** The "Complete the Else-If (Fare Discount)" may have been slightly difficult at first because I initially, didn't know what placeholder to use for char variables in printing, but learning that also helped me in my programming.
-- **My best program here:** [Condo Unit Number](https://hurtado25.addu.edu.ph/mod/resource/view.php?id=23054)
+- **My best program here:** [Condo Unit Number](<02-Control-Structures/Condo Unit Number>)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned even more in Java by using methods and arrays, which I find to be significantly useful for many reasons, such as preventing "brute force" with methods and keeping track of tons of data with arrays.
 - **What was hard, and what helped:** Nothing in particular was hard. Rather, both activities in this topic ("Grade Classification" and "Hands-On Activity") did help me a lot in learning Java.
-- **My best program here:** [Grade Classification](https://hurtado25.addu.edu.ph/mod/vpl/view.php?id=22202)
+- **My best program here:** [Grade Classification](<03-Methods-and-Arrays/Grade Classification>)
 
 ### Topic 4: Classes and Objects
 - **What I learned:** This serves as the culmination of all that I've learned up to this point. Here, I continued to learn more about Java through classes and objects, and creating and managing them.
 - **What was hard, and what helped:** "School Coop Item" was hard, but it also helped broaden my knowledge and thinking skills in Java programming and in the programming  field of classes and objects.
-- **My best program here:** [School Coop Item](https://hurtado25.addu.edu.ph/mod/vpl/view.php?id=23256)
+- **My best program here:** [School Coop Item](<04-Classes-and-Objects/School Coop Item>)
 
 ### Topic 5: Inheritance
 - **What I learned:** I have learned about inheritance, parent or superclasses, child or subclasses, and what both of them have in common and how to use that to my advantage in programming.
 - **What was hard, and what helped:** "School Coop Item (Inheritance)" was even more difficult, but it also helped me to appreciate the beauty of making and managing superclasses and subclasses.
-- **My best program here:** [School Coop Item (Inheritance)](https://hurtado25.addu.edu.ph/mod/vpl/view.php?id=23267)
+- **My best program here:** [School Coop Item (Inheritance)](<05-Inheritance/School Coop Item (Inheritance)>)
 
 ---
 
