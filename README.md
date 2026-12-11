@@ -61,7 +61,7 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 ### Topic 2: Control Structures
 - **What I learned:** I learned even more in Java, such as using loops, nested loops, conditionals, switch, and break and continue.
 - **What was hard, and what helped:** The "Complete the Else-If (Fare Discount)" may have been slightly difficult at first because I initially, didn't know what placeholder to use for char variables in printing, but learning that also helped me in my programming.
-- **My best program here:** [Condo Unit Number](<02-Control-Structures/Condo Unit Number>)
+- **My best program here:** [Condo Unit Number](<02-Control-Structures/Nested Loops, Break, and Continue/Condo Unit Number>)
 
 ### Topic 3: Methods and Arrays
 - **What I learned:** I learned even more in Java by using methods and arrays, which I find to be significantly useful for many reasons, such as preventing "brute force" with methods and keeping track of tons of data with arrays.
